@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syafila💕</title>
+    <meta name="description" content="Website kenangan romantis untuk orang yang paling spesial di hatiku.">
+    <meta property="og:title" content="Our Story 💕">
+    <meta property="og:description" content="Perjalanan cinta kita dari awal hingga selamanya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">💕Syafila💕</a>
+        <div class="nav-links">
+            <a href="#counter">Counter</a>
+            <a href="#kenangan">Kenangan</a>
+            <a href="#letter">Letter</a>
+        </div>
+        <div class="music-controls">
+            <button class="music-btn" id="musicBtn" aria-label="Toggle Music">
+                🎵
+            </button>
+            <input type="range" id="volumeSlider" class="volume-slider" min="0" max="1" step="0.05" value="0.5"
+                aria-label="Volume">
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle fade-in">untuk seseorang yang paling spesial</p>
+            <h1 class="hero-title fade-in">
+                <span class="name-highlight">Syafila Hadi</span>
+                <span class="name-highlight">Tri Amanda</span>
+            </h1>
+            <p class="hero-date fade-in">Sejak 28 April 2023</p>
+            <div class="hero-divider fade-in">
+                <span>♥</span><span>♥</span><span>♥</span>
+            </div>
+            <p class="hero-quote fade-in">"Setiap momen bersamamu adalah kenangan terindah yang tak akan pernah
+                kulupakan."</p>
+            <a href="#counter" class="scroll-btn fade-in">
+                <span>Scroll Down</span>
+                <div class="scroll-arrow">↓</div>
+            </a>
+        </div>
+    </header>
+
+    <!-- Love Counter Section -->
+    <section class="counter-section" id="counter">
+        <div class="container">
+            <h2 class="section-title fade-in">Until Today</h2>
+            <div class="counter-grid fade-in">
+                <div class="counter-card">
+                    <span class="counter-number" id="counterDays">0</span>
+                    <span class="counter-label">Hari</span>
+                </div>
+                <div class="counter-card">
+                    <span class="counter-number" id="counterHours">0</span>
+                    <span class="counter-label">Jam</span>
+                </div>
+                <div class="counter-card">
+                    <span class="counter-number" id="counterMinutes">0</span>
+                    <span class="counter-label">Menit</span>
+                </div>
+                <div class="counter-card">
+                    <span class="counter-number" id="counterSeconds">0</span>
+                    <span class="counter-label">Detik</span>
+                </div>
+            </div>
+            <p class="counter-message fade-in">...dan setiap detiknya terasa istimewa bersamamu 💖</p>
+        </div>
+    </section>
+
+    <!-- Polaroid Memories Section -->
+    <section class="polaroid-section" id="kenangan">
+        <div class="container">
+            <h2 class="section-title fade-in">Kenangan Kita</h2>
+            <p class="section-subtitle fade-in">Setiap foto menyimpan seribu cerita tentang kita</p>
+
+            <div class="polaroid-grid" id="polaroidGrid">
+                <!-- Foto-foto akan di-generate otomatis oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev">‹</button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext">›</button>
+        <img class="lightbox-img" id="lightboxImg" alt="Enlarged photo">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <!-- Love Letter Section -->
+    <section class="letter-section" id="letter">
+        <div class="container">
+            <h2 class="section-title fade-in" style="margin-bottom: 20px;">Pesan Untukmu</h2>
+            <p class="section-subtitle fade-in" style="margin-bottom: 60px;">Ada pesan spesial, coba buka amplopnya ya
+                💌</p>
+
+            <div class="envelope-wrapper fade-in" id="envelopeWrapper">
+                <div class="envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-body">
+                        <div class="envelope-left"></div>
+                        <div class="envelope-right"></div>
+                        <div class="envelope-bottom"></div>
+                        <p class="envelope-hint">Klik untuk Membuka</p>
+                    </div>
+
+                    <div class="envelope-paper">
+                        <div class="letter-content">
+                            <h2 class="letter-title">Teruntuk Syafila</h2>
+                            <div class="letter-divider">~ ♥ ~</div>
+                            <p class="letter-text">
+                                Hai pil,
+                            </p>
+                            <p class="letter-text">
+                                Aku gatau mau mulai dari mana buat nulis ini. Mungkin aku sadar, ada perasaan kamu yang
+                                terluka karena aku. Dan mikirin itu aku sangat sangat menyesal karena udah bikin kamu
+                                sakit hati dan trauma. Aku nulis ini bukan buat pembelaan dan bukan buat maksa kamu
+                                untuk maafin aku. Aku cuman pengen ngutarain rasa sayang aku ke kamu aja.
+                            </p>
+                            <p class="letter-text">
+                                Pertama-tama, aku bener bener minta maaf. Maaf jika sikap aku, kata kata aku, cara
+                                aku memperlakukan kamu yang sering membuat kamu merasa tidak dihargai. Maaf kalau aku
+                                sering membuat kamu merasa sendirian. Dan maaf jika aku pernah membuat kamu meragukan
+                                perasaan aku. Percayalah, ga pernah sekalipun aku berniat atau ada niat untuk menyakiti
+                                kamu. Ga pernah ada niat untuk buat kamu merasa tidak penting atau tidak dihargai.
+                                Justru Sebaliknya, kamu adalah orang yang sangat berarti buat hidup aku. Kamu adalah
+                                orang yang hadir ngebawa warna baru di hidup aku. Banyak hal hal kecil maupun besar yang
+                                hadir setelah aku sama kamu. Mungkin kamu ga pernah menyadari betapa berharganya
+                                kehadiran kamu di hidup aku. Aku bisa jadi diri aku yang sebenarnya ya cuman di depan
+                                kamu, bisa berlagak seperti anak kecil, seperti orang gila, seperti apapun cuman didepan
+                                kamu. Dimana itu adalah hal yang ga mungkin aku lakuin depan umum.
+                            </p>
+                            <p class="letter-text">
+                                Aku tau kata maaf mungkin ga akan cukup buat memperbaiki semuanya. Aku tau trauma ga
+                                selalu bisa sembuh dengan kata kata. Tapi aku tetep ingin kamu tau bahwa aku bener bener
+                                menyesal. Aku bener bener berharap bisa memperbaiki semuanya (walau mungkin itu susah).
+                                Aku tau aku bukan manusia sempurna. Aku masih sering ngelakui kesalahan, masih sering
+                                salah bersikap, dan kadang ga cukup peka sama kamu. Tapi satu hal yang selalu jujur dari
+                                aku adalah persaaan kamu ke aku. Masih sama dari awal aku kenal ke kamu. Dan mungkin
+                                sekarang aku sedang belajar dengan cara yang paling aku tidak sukai, dengan menyadari
+                                bahwa aku gagal bikin kamu bahagia, gagal bikin ngejagain kamu. Kalau bisa ngulang dari
+                                awal, mungkin ada banyak hal yang ingin aku perbaiki. Banyak sikap yang ingin aku ubah.
+                                Banyak kata kata yang ingin aku tarik kembali. Tapi aku tau itu adalah hal yang
+                                mustahil. Yang sekarang aku bisa lakukan adalah hanya berkata jujur tentang perasaan aku
+                                ke kamu, berkali kali aku ngomong gini, aku pun tau kamu muak dengan semua omongan ini.
+                                Aku tidak ingin kehilangan kamu. Aku tidak ingin semua kenangan, cerita, dan semua
+                                perasaan yang pernah kita sama sama rangkai harus hancur hanya karena aku tidak cukup
+                                baik untuk menjaganya. Tapi di saat yang sama, aku juga tidak ingin memaksa kamu untuk
+                                tetap sama aku jika hati kamu masih terluka. Kalau kamu butuh waktu, aku akan
+                                menghargainya. kalau kamu masih marah aku ngerti. Semua perasaan kamu itu valid, dan aku
+                                ga akan pernah menyalahkan kamu untuk itu. Aku harap di suatu saat nanti kamu bisa
+                                melihat bahwa dibalik semua kesalahan kesalahan aku ada orang yang selalu belajar dari
+                                kesalahan itu untuk menjadi pasangan yang lebih baik lagi, dibalik semua kesalahan itu
+                                terdapat orang yang tulus sayang sama kamu. Dan jika suatu hari nanti kamu ngasih
+                                kesempatan itu lagi. Aku ga akan menyianyiakan kesempatan itu. Aku akan berusaha lebih
+                                baik, lebih peka dan lebih menghargai kamu dari sebelumnya.
+                            </p>
+                            <p class="letter-signature">
+                                Dengan segenap cinta,<br>
+                                <span class="signature-name">— Ojan yang sayang sama kamu♥</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-hearts">
+                <span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+            </div>
+            <p class="footer-text">Dibuat dengan 💕 untuk orang yang paling aku sayangi</p>
+            <p class="footer-year">Our Story © 2023 — Selamanya</p>
+        </div>
+    </footer>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop autoplay>
+        <source src="Sssst....mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
